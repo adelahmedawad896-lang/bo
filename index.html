@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كتابك الالكتروني📚</title>
+    <link rel="stylesheet" href="index.css">
+                        <style>
+        body { font-family: Arial, sans-serif; background-image:url(2929498780e0a23caa571b5e3d7c8430.jpg); padding: 20px; text-align: center;  }
+        input[type="text"] { width: 300px; padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 5px; }
+        ul { list-style-type: none; padding: 0; margin-top: 20px; }
+        li { background-color: #1b1a1a; margin: 5px auto; padding: 10px; width: 280px; border: 1px solid #000000; border-radius: 5px; display: none; /* إخفاء العناصر افتراضياً */ }
+        .show { display: flex; } 
+
+
+ #searchInput{
+          flex: 1;
+            padding: 15px 20px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+             /* border-top-left-radius: 20px; */
+            border-top-right-radius: 25px;
+             /* border-bottom-left-radius: 20px;  */
+            border-bottom-right-radius: 25px;
+            width: 600px;
+            height: 70px;
+        
+        }
+        #searchInput:hover{
+                       transform:translateY(-5px) scale(1.08);
+    background:linear-gradient(#c9c7c6,#ffffff);
+    color:#222;
+    box-shadow:0 0 20px rgb(255, 115, 0);
+        }
+    </style>
+</head>
+<body dir="rtl">
+     
+        
+    <div class="cntaner">
+        <div class="my progect">
+           <h1 style="font-size: 100px; margin-top: 400px;">كِتَابُكَ الإِلِكْتُرُونِيّ </h1>
+
+        </div>
+          <br>
+            <br>
+       
+  
+
+        <section class="hero">
+
+
+
+
+                 <h1>مرحبا بك في عالم المعرفه</h1>
+            <p>اقرأ الاف الكتب ,تعلم, في مكان واحد</p>
+            <br>
+            <br>
+            <br> 
+<!--            
+             <input type="text" class="search-input" placeholder="بحث🔍" required> -->
+                 <!-- <button class="search-btn">بحث</button> -->
+ 
+
+
+  <input type="text" id="searchInput" placeholder="ما الذي تبحث عنه؟">
+<button class="search-btn" onclick="searchAndRedirect(document.getElementById('searchInput').value)">ابحث</button>
+
+
+    <ul id="myList">
+        <li>مداد قلبي</li>
+        <li>حب لا يرويه التوراب</li>
+        <li>احب نفسي</li>
+        <li>في قلبي انثه عبريه</li>
+        <li>نزيف قلبي</li>
+        <li>انت لي</li>
+        <li>ماجدوله</li>
+        <li>عالم الجن</li>
+        <li> تنفصام</li>
+        <li>لعنه الحب</li>
+        <li> العميل اكس</li>
+        <li>الخياط</li>
+        <li>القتل الهاوس</li>
+        <li>المتشكل</li>
+        <li>الشيطان</li>
+        <li>صدي المشاعر</li>
+        <li>المشاعر</li>
+        <li>ظلام اليل</li>
+        <li>في متهات القلب</li>
+        <li>لحظه ادراك</li>
+        <li>نصف نبض</li>
+        <li>الحزن الصامت</li>
+        <li>القصاءد الناجيات</li>
+        <li> رف: الكتب الرومنسيه</li>
+        <li>رف: الكتب الحزينه</li>
+        <li> رف: الكتب الرعب</li>
+       
+    </ul>
+
+    <script>
+     
+        const searchInput = document.getElementById('searchInput');
+  
+        const items = document.querySelectorAll('#myList li');
+
+   
+        searchInput.addEventListener('input', function() {
+            const filter = searchInput.value.toLowerCase(); // تحويل النص المدخل لحروف صغيرة
+
+            items.forEach(item => {
+                const text = item.textContent.toLowerCase(); // النص داخل العنصر
+
+                if (text.includes(filter) && filter !== "") {
+                    item.classList.add('show');
+                } else {
+                    item.classList.remove('show');
+                }
+            });
+        });
+
+
+    function searchAndRedirect(query) {
+    
+    if (!query || query.trim() === "") {
+        alert("يرجى إدخال كلمة للبحث.");
+        return;
+    }
+
+    const cleanQuery = query.trim().toLowerCase();
+
+    const routes = {
+        "الرئيسية": "index.html",
+        "اتصل بنا": "contact.html",
+        "خدماتنا": "services.html"
+    };
+
+    if (routes[cleanQuery]) {
+        
+        window.location.href = routes[cleanQuery];
+    } else {
+        
+        const googleSearchUrl = `https://google.com{encodeURIComponent(cleanQuery)}`;
+        window.location.href = googleSearchUrl;
+    }
+}
+
+
+    </script>
+
+        </section>
+
+
+    <nav class="navbar">
+    <a href="index.html">الرئسيه</a>
+    <a href="الامتحان/index.html">تعريفي</a>
+    <a href="اطفالي/book.html">تفاعلي</a>
+    <a href="">دخول</a>
+    <a href="tawasel/index.html">تواصل معنا</a>
+  
+</nav> 
+    <div class="vi">
+
+    </div>
+
+    <h1 class="love"> رف: الكتب الرومانسيه 💖</h1>
+    
+<div class="book">
+
+
+
+    <div class="book-card">
+   
+        <img src="https://cdn.abjjad.com/pub/9b0395f9-09a2-4006-aa12-7505670aa01f-192X290.png" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+في قلبي أنثى عبرية</h2>
+        
+   
+        <a href="https://books.google.com.om/books?id=exdnDQAAQBAJ&printsec=frontcover&hl=ar#v=onepage&q&f=false" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+
+
+    
+    <div class="book-card">
+   
+        <img src="https://cdn.abjjad.com/pub/b42ccaf0-edab-445f-91c3-0354575d5e4a-192X290.png" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+انت لي</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/0fcdbe4d-d5fa-41dc-9c06-d19fc03e9fc4" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+
+        
+    </div>
+
+
+       <div class="book-card">
+   
+        <img src="https://cdn.abjjad.com/pub/6afa38e7-6faa-4b62-b417-b01fb1811a15-192X290.png" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+ما جدولين</h2>
+        
+   
+        <a href="https://ta.edu.sa/wp-content/uploads/2020/09/%D9%83%D8%AA%D8%A7%D8%A8-%D9%85%D8%A7%D8%AC%D8%AF%D9%88%D9%84%D9%8A%D9%86-%D9%84%D9%84%D9%83%D8%A7%D8%AA%D8%A8-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%84%D8%B7%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%84%D9%88%D8%B7%D9%8A.pdf" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+        
+    </div>
+
+
+
+       <div class="book-card">
+   
+        <img src="https://cdn.abjjad.com/pub/c8843344-e7eb-4231-b7cb-4e8172f2e8bf-192X290.png" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+هيبتا</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/0fcdbe4d-d5fa-41dc-9c06-d19fc03e9fc4" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+
+        
+    </div>
+
+
+
+       <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2026-07/439844249813.jpg?itok=U3Zl2c2P" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+ حب لايرويه التراب</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/b4c96a03-7f5d-4f5d-950e-e343b4fcce08" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+        
+    </div>
+
+
+       <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2026-06/923550278024.jpg?itok=Wbq1_axO" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+مداد قلبي</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/c2f05615-c6a6-4d18-b60b-795969e0561c" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+        
+    </div>
+
+       <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2024-10/173614951.jpg?itok=WfausjCu" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+احب نفسي</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/563c3d7e-122a-4d42-8e8d-9b473b031853" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+        
+    </div>
+
+
+       <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2025-12/505026875.jpg?itok=gBAargjH" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :
+نزيف القلب</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/4663f5bf-92db-48be-8525-30175412953c" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+
+
+            <hr>
+            <hr>
+
+             </div>
+                         <footer>
+                    <div class="tab">
+                        <h6 style=" background-image: url(64ae99f9ec7796160050398fe65f2ae2.jpg); height: 200px ; width: 1300px; margin-bottom: 200px; border-radius: 20px; margin-right: 230px; margin-top: 30px;
+                      " ></h6></footer>
+       
+         </div>
+        
+    </div>
+
+    <h1 class="loves"> رف:الكتب الرعب</h1>
+    
+<div class="books">
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2023-05/469180881.jpg?itok=dGJMC6kb" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :عالم الجن
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/96910458-d396-461d-8869-5ff9eb11bb80" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2026-05/965755710.jpg?itok=eI_2NNCC" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :تنفصام
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/a5d98d1a-1cba-4ae3-9a57-84ba068f2c6e" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2026-04/733215815334.jpg?itok=Eu0Og5Wu" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : لعنه الحب
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/c55ced8c-e647-407a-b1c0-b4f3df2a7827" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+
+
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2026-05/914933370899.jpg?itok=ACN-BAqc" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : العميل اكس
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/bf7b120a-9c9e-46f4-9bce-6c3a1bc08f65" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2024-09/834073208.jpg?itok=r-zwO8lk" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : الخياط
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/de135f02-7934-40a8-98d4-a7a453fc2d4a" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2026-07/746188257430.jpg?itok=HWezqjcp" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : القتل الهاوس
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/1ed185d0-0ae8-45e2-abb7-f0f2f29a270d" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2023-07/752284265.jpeg?itok=3m0bdS3l" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : المتشكل
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/474ad810-79b8-4a86-a7c6-174fd68ac93c" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-06/245555624804.jpg?itok=Bu9sMnca" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : الشيطان
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/49f0dfcc-bb5a-4e5e-b4e2-703fb027a043" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+
+
+    </div>
+
+    <footer>
+          <div class="tab">
+  <h6 style=" background-image: url(thumbnail_16_9_1x.webp); height: 200px ; width: 1300px; margin-bottom: 200px; border-radius: 20px; margin-right: 230px; margin-top: 30px;
+  " ></h6></footer>
+       
+         </div>
+    </div>
+
+    <h1 class="loves"> رف:الكتب الحزينه</h1>
+    
+<div class="books">
+
+
+
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2024-09/194656163.jpg?itok=K5WHcCj2" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : الحزن الصامت
+        
+   
+        <a href="https://www.ktobati.com/book/reading/9e81f443-9c7f-47ce-a311-f3cc0929b796" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-07/196857593182.jpg?itok=AVgn06bp" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : صدي المشاعر
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/03678f06-6fac-4a78-80c8-b03ea547c8bc" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2024-09/316009682.jpg?itok=j6I2woZl" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : مشاعر
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/1c1ad900-6bcd-4812-bdc0-a94dac8a4cc2" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2022-03/774864.jpg?itok=qDxgjMAJ" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : ظلام اليل
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/02474095-cb34-466a-bff8-0664b84eb323" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-09/983006008067.jpg?itok=mh48ybjs" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :لحظه ادراك
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/e992751c-6ddd-45cd-bf5d-d832436fdd18" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2024-09/512431700.jpg?itok=2Wf8pxXR" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : في متهات القلب
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/0a0b5074-f73c-413a-9766-9dd48273c55b" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-08/561030312937.jpg?itok=6rDQEVr-" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : القصاءد الناجيات
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/54c87f15-d070-44fe-b618-f8c580acd593" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-10/756757575.jpg?itok=D4VmkE2g" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : نصف نبض
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/125fc347-b0a7-4b6e-8f73-1296bb2a8885" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+
+
+    </div>
+
+
+
+    
+    <footer>
+          <div class="tab">
+  <h6 style=" background-image: url(thumbnail_16_9_1x.webp); height: 200px ; width: 1300px; margin-bottom: 200px; border-radius: 20px; margin-right: 230px; margin-top: 30px;
+  " ></h6></footer>
+       
+         </div>
+
+
+
+    </div>
+
+
+
+
+
+    
+    <h1 class="loves"> رف:الكتب الحزينه</h1>
+    
+<div class="books">
+
+
+
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/medium/public/2024-09/194656163.jpg?itok=K5WHcCj2" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : الحزن الصامت
+        
+   
+        <a href="https://www.ktobati.com/book/reading/9e81f443-9c7f-47ce-a311-f3cc0929b796" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-07/196857593182.jpg?itok=AVgn06bp" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : صدي المشاعر
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/03678f06-6fac-4a78-80c8-b03ea547c8bc" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2024-09/316009682.jpg?itok=j6I2woZl" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : مشاعر
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/1c1ad900-6bcd-4812-bdc0-a94dac8a4cc2" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2022-03/774864.jpg?itok=qDxgjMAJ" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : ظلام اليل
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/02474095-cb34-466a-bff8-0664b84eb323" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-09/983006008067.jpg?itok=mh48ybjs" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب :لحظه ادراك
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/e992751c-6ddd-45cd-bf5d-d832436fdd18" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2024-09/512431700.jpg?itok=2Wf8pxXR" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : في متهات القلب
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/0a0b5074-f73c-413a-9766-9dd48273c55b" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-08/561030312937.jpg?itok=6rDQEVr-" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : القصاءد الناجيات
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/54c87f15-d070-44fe-b618-f8c580acd593" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+    <div class="book-card">
+   
+        <img src="https://www.ktobati.com/sites/default/files/styles/book_cover/public/2025-10/756757575.jpg?itok=D4VmkE2g" alt="غلاف الكتاب" class="book-image">
+        
+      
+        <h2 class="book-title">اسم الكتاب : نصف نبض
+</h2>
+        
+   
+        <a href="https://www.ktobati.com/book/reading/125fc347-b0a7-4b6e-8f73-1296bb2a8885" target="_blank" class="read-btn">قراءة الكتاب PDF</a>
+    </div>
+
+
+    </div>
+
+
+
+    
+    <footer>
+          <div class="tab">
+  <h6 style=" background-image: url(thumbnail_16_9_1x.webp); height: 200px ; width: 1300px; margin-bottom: 200px; border-radius: 20px; margin-right: 230px; margin-top: 30px;
+  " ></h6></footer>
+       
+         </div>
+
+
+
+    </div>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+    
+
+
+            
+               
